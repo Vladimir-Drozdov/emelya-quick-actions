@@ -213,7 +213,6 @@ class EmelyaQuickActions extends LitElement {
       pointer-events: none;
     }
 
-    /* ── Modal ── */
     .modal-overlay {
       position: fixed;
       inset: 0;
