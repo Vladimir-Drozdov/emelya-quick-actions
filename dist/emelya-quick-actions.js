@@ -698,7 +698,6 @@ class EmelyaQuickActionsEditor extends LitElement {
       gap: 16px;
     }
 
-    /* ── List ── */
     .list {
       display: flex;
       flex-direction: column;
@@ -760,7 +759,6 @@ class EmelyaQuickActionsEditor extends LitElement {
       color: var(--primary-text-color);
     }
 
-    /* ── Toolbar ── */
     .toolbar {
       display: flex;
       gap: 8px;
@@ -771,7 +769,6 @@ class EmelyaQuickActionsEditor extends LitElement {
       --mdc-theme-primary: var(--primary-color);
     }
 
-    /* ── Editor panel ── */
     .editor-header {
       display: flex;
       align-items: center;
@@ -932,7 +929,6 @@ class EmelyaQuickActionsEditor extends LitElement {
     const action = (this.config.actions || [])[index];
     const actionCfg = action?.[actionKey] || {};
 
-    // Use _actionStates as source of truth so Lit re-renders on change
     const stateKey = `${index}_${actionKey}`;
     const savedInState = this._actionStates[stateKey];
     const defaultVal = actionKey === "tap_action" ? "more-info" : "none";
@@ -1098,7 +1094,7 @@ class EmelyaQuickActionsEditor extends LitElement {
   _addAction() {
     const actions = [...(this.config.actions || [])];
     actions.push({
-      label: 'Новая кнопка',
+      label: '',
       icon: '',
       entity: '',
       tap_action: { action: 'more-info' },
